@@ -1,6 +1,8 @@
 ---
 title: "About Alvaro"
 toc: false
+aliases:
+  - /about/
 ---
 
 Hello! I am an applied economist and PhD student at Colorado State University's Department of Agricultural and Resource Economics.

@@ -1,6 +1,10 @@
 ---
 title: "Research"
 toc: true
+aliases:
+  - /posts/
+  - /categories/
+  - /tags/
 toc-depth: 2
 toc-location: left
 ---
@@ -74,7 +78,7 @@ The analysis additionally discusses, to the extent detectable, implications of c
 
 Ceballos, F., M. A. Hernandez, and A. Espinoza Hernandez. 2023. Working paper.
 
-[PDF](files/internal-migration-propensity-index.pdf)
+[PDF](assets/Internal-MPI%20for%20Guatemala%20and%20Honduras%20-%20Formatted.pdf)
 
 <details>
 <summary>Abstract</summary>
@@ -241,7 +245,7 @@ With C. Farías. 2017. In *Agricultura Chilena: Reflexiones y Desafíos al 2030*
 
 M.Sc. in Applied Economics, University of Chile, 2018. Advisor: Prof. Carlos Noton N.
 
-[Summary (1 page)](files/msc-thesis-summary.pdf) · [Full version](files/msc-thesis-full.pdf) · [University repository (in Spanish)](https://repositorio.uchile.cl/handle/2250/168680)
+[Summary (1 page)](assets/1-page-summary-Msc-Thesis.pdf) · [Full version](assets/informefinal_eng.pdf) · [University repository (in Spanish)](https://repositorio.uchile.cl/handle/2250/168680)
 
 <details>
 <summary>Abstract</summary>

@@ -8,7 +8,9 @@ project:
     - "*.qmd"
   resources:
     - cv.pdf
-    - "files/"
+    - "assets/"
+    - googled6c65b3cef008130.html
+    - BingSiteAuth.xml
     - "images/"
     - "css/academicons/"
 
@@ -16,8 +18,8 @@ website:
   title: "Alvaro Espinoza H."
   description: "Academic website of Alvaro Espinoza H., applied economist and PhD student at Colorado State University"
   image: images/photo.jpg
-  site-url: https://alvaroeh.github.io/website
-  repo-url: https://github.com/alvaroeh/website
+  site-url: https://alvaroeh.github.io
+  repo-url: https://github.com/alvaroeh/alvaroeh.github.io
   search:
     location: navbar
     type: overlay
@@ -37,7 +39,7 @@ website:
         href: cv.qmd
   page-footer:
     left: "© 2026 Alvaro Espinoza H."
-    center: "Made with [Quarto](https://quarto.org/) · [Template credits](https://github.com/alvaroeh/website#credits)"
+    center: "Made with [Quarto](https://quarto.org/) · [Template credits](https://github.com/alvaroeh/alvaroeh.github.io#credits)"
     right:
       - icon: envelope
         href: mailto:a.espinozahernandez@colostate.edu

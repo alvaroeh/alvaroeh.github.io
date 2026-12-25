@@ -1,0 +1,11 @@
+---
+title: "Page not found"
+toc: false
+---
+
+This website was recently redesigned, so the page you want may have moved.
+
+- [Research papers](/research.qmd)
+- [Policy reports](/reports.qmd)
+- [CV](/cv.qmd)
+- [Home](/index.qmd)

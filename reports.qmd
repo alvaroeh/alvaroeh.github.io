@@ -12,7 +12,7 @@ Ministry of Justice and Human Rights and Inter-American Development Bank, 2021. 
 
 I led a team of three. We forecast demand for the program from administrative data and surveyed prosecutors and judges.
 
-[Report, parts 1 and 2](files/juvenile-justice-report-parts-1-2.pdf) · [Report, part 3](files/juvenile-justice-report-part-3.pdf) · [Ministry summary](https://www.minjusticia.gob.cl/media/2022/09/Estudio_via_glosa_presupuestaria_Cooperacion_Tecnica_BID_en_marco_de_la_preparacion_a_la_reforma_ReinsercionSocialJuvenil.pdf)
+[Report, parts 1 and 2](assets/Informe_Demanda_y_Anexos_25012021.pdf) · [Report, part 3](assets/InformeBrechas_final_11052021.pdf) · [Ministry summary](https://www.minjusticia.gob.cl/media/2022/09/Estudio_via_glosa_presupuestaria_Cooperacion_Tecnica_BID_en_marco_de_la_preparacion_a_la_reforma_ReinsercionSocialJuvenil.pdf)
 :::
 
 ::: {.paper}
@@ -42,7 +42,7 @@ Ministry of Education and Education Quality Assurance Agency, 2013.
 
 I contributed research and project management to the education quality index used to classify schools by performance.
 
-[Final report (8.7 MB)](files/school-accountability-report-2013.pdf) · [Official decree](https://bcn.cl/3egtr)
+[Final report (8.7 MB)](assets/20130712_Informe_Ordenacion.pdf) · [Official decree](https://bcn.cl/3egtr)
 
 <details>
 <summary>More about this project</summary>

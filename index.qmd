@@ -45,7 +45,7 @@ IFPRI Discussion Paper 2168, 2023. With M. A. Hernández, M. L. Berrospi, K. Dec
 :::
 
 ::: {.paper}
-### [Internal Migration Propensity Index (i‑MPI) for Guatemala and Honduras](files/internal-migration-propensity-index.pdf)
+### [Internal Migration Propensity Index (i‑MPI) for Guatemala and Honduras](assets/Internal-MPI%20for%20Guatemala%20and%20Honduras%20-%20Formatted.pdf)
 
 Working paper, 2023. With F. Ceballos and M. A. Hernández.
 :::
