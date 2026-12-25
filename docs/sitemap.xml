@@ -1,43 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.laurenchenarides.com/workshops.html</loc>
-    <lastmod>2026-10-16T16:08:10.889Z</lastmod>
+    <loc>https://alvaroeh.github.io/website/teaching.html</loc>
+    <lastmod>2026-12-25T15:47:10.965Z</lastmod>
   </url>
   <url>
-    <loc>https://www.laurenchenarides.com/research.html</loc>
-    <lastmod>2026-10-16T16:08:10.888Z</lastmod>
+    <loc>https://alvaroeh.github.io/website/reports.html</loc>
+    <lastmod>2026-12-25T15:47:11.001Z</lastmod>
   </url>
   <url>
-    <loc>https://www.laurenchenarides.com/media.html</loc>
-    <lastmod>2026-10-16T16:08:10.888Z</lastmod>
+    <loc>https://alvaroeh.github.io/website/cv.html</loc>
+    <lastmod>2026-12-25T15:47:10.962Z</lastmod>
   </url>
   <url>
-    <loc>https://www.laurenchenarides.com/cv.html</loc>
-    <lastmod>2026-10-16T16:08:10.760Z</lastmod>
+    <loc>https://alvaroeh.github.io/website/bio.html</loc>
+    <lastmod>2026-12-25T15:48:02.545Z</lastmod>
   </url>
   <url>
-    <loc>https://www.laurenchenarides.com/build_git_website.html</loc>
-    <lastmod>2026-05-05T19:43:26.675Z</lastmod>
+    <loc>https://alvaroeh.github.io/website/index.html</loc>
+    <lastmod>2026-12-25T15:48:02.546Z</lastmod>
   </url>
   <url>
-    <loc>https://www.laurenchenarides.com/bio.html</loc>
-    <lastmod>2026-10-16T16:53:55.865Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.laurenchenarides.com/center.html</loc>
-    <lastmod>2026-05-03T03:22:39.096Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.laurenchenarides.com/index.html</loc>
-    <lastmod>2026-10-16T16:47:48.245Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.laurenchenarides.com/podcast.html</loc>
-    <lastmod>2026-10-16T16:08:10.888Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.laurenchenarides.com/teaching.html</loc>
-    <lastmod>2026-10-16T16:08:10.889Z</lastmod>
+    <loc>https://alvaroeh.github.io/website/research.html</loc>
+    <lastmod>2026-12-25T15:47:11.000Z</lastmod>
   </url>
 </urlset>

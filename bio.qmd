@@ -1,30 +1,26 @@
 ---
 title: "About Alvaro"
 toc: false
-toc-location: left
-preview: images/photo.jpg
-lightbox: true
-execute: 
-  echo: false
-  warning: false
 ---
 
 Hello! I am an applied economist and PhD student at Colorado State University's Department of Agricultural and Resource Economics.
 
-See my <a href="cv.pdf" target="_blank" rel="noopener noreferrer">CV</a> for more details.
+My dissertation studies food assistance in the United States: how households use SNAP benefits, how restrictions on sugary drinks affect them, and how universal school meals relate to food insufficiency. I also work with Dr. Alessandro Bonanno on how food insecurity is measured among adults aged 50 and over.
 
-# Short Bio
+See my [CV](cv.qmd) for more details.
 
------
+## Short bio
 
-### Let’s talk.
+Alvaro Espinoza H. is a third-year PhD student in Agricultural and Resource Economics at Colorado State University, with an M.Sc. in Applied Economics and an undergraduate degree in Business Engineering and Economics, both with distinction, from the University of Chile.
 
-<iframe 
-  src="https://hz1r899b.forms.app/lets-get-touch"
-  width="100%" 
-  height="600" 
-  frameborder="0" 
-  style="border: none;">
-</iframe>
+Before the PhD, Alvaro was a Research Assistant at the International Food Policy Research Institute (IFPRI), working on impact evaluation, internal migration and market concentration in agrifood value chains. Earlier work includes evaluations of public programs for Chilean ministries and research on competition and price transmission in food markets at Chile's Bureau of Agricultural Studies and Policy (ODEPA).
 
-<!-- https://forms.app/myforms -->
+## Let's talk {#lets-talk}
+
+If you want to know more about a paper, or are working on a related topic, please write to me. I'd be happy to learn about your research and explore opportunities to collaborate on program evaluations, public policy or market analysis.
+
+[Email me](mailto:a.espinozahernandez@colostate.edu){.btn .btn-primary}
+
+a.espinozahernandez@colostate.edu \
+Department of Agricultural and Resource Economics, Colorado State University \
+Fort Collins, Colorado

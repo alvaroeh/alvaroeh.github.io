@@ -1,26 +1,53 @@
 ---
 title: "Alvaro Espinoza H."
-image: "images/photo.jpg"
-execute: 
-  echo: false
-  warning: false
+image: images/photo.jpg
+image-alt: "Alvaro Espinoza on a rocky summit with forested mountains behind"
 about:
   template: trestles
+  image-shape: rounded
   links:
-    - text: '<i class="ai ai-cv fa-lg"></i>'
-      href: https://github.com/alvaroeh/website/cv.pdf
-    - icon: github
-      href: https://github.com/alvaroeh
-    - icon: linkedin
-      href: www.linkedin.com/in/alvaroeh18
-    - text: '<i class="ai ai-google-scholar fa-lg"></i>'
+    - icon: file-earmark-person
+      text: CV
+      href: cv.qmd
+    - icon: envelope
+      text: Email
+      href: mailto:a.espinozahernandez@colostate.edu
+    - text: '<i class="ai ai-google-scholar"></i> Scholar'
       href: https://scholar.google.com/citations?hl=en&user=fDPIi2MAAAAJ
-    - text: '<i class="ai ai-orcid fa-lg"></i>'
+    - text: '<i class="ai ai-orcid"></i> ORCID'
       href: https://orcid.org/0009-0005-2462-5499
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/alvaroeh18/
+    - icon: github
+      text: GitHub
+      href: https://github.com/alvaroeh
 ---
 
 ### Welcome to my personal website!
 
 I am an applied economist, dog father, cyclist, and PhD student in the Department of Agricultural and Resource Economics at Colorado State University. My research interests are development, consumer and producer economics.
 
-Please visit my [research](research.qmd) page, read more [about me](bio.qmd), or [get in touch](bio.qmd#looking-for-a-speaker-advisor-or-collaborator-lets-talk) if you are interested in collaborating or learning more about my work.
+Please visit my [research](research.qmd) page, read more [about me](bio.qmd), or [get in touch](bio.qmd#lets-talk) if you are interested in collaborating or learning more about my work.
+
+## Recent papers
+
+::: {.paper}
+### [Integrated Value Chain Interventions in Vulnerable Settings: Evidence from Guatemala](https://hdl.handle.net/10568/186301)
+
+IFPRI Discussion Paper 2458, 2026. With F. Ceballos, M. A. Hernández and C. Paz. Under review at *Food Policy*.
+:::
+
+::: {.paper}
+### [The Role of Market Concentration in the Agrifood Industry](https://doi.org/10.2499/p15738coll2.136567)
+
+IFPRI Discussion Paper 2168, 2023. With M. A. Hernández, M. L. Berrospi, K. Deconinck, J. Swinnen and R. Vos.
+:::
+
+::: {.paper}
+### [Internal Migration Propensity Index (i‑MPI) for Guatemala and Honduras](files/internal-migration-propensity-index.pdf)
+
+Working paper, 2023. With F. Ceballos and M. A. Hernández.
+:::
+
+[See all research](research.qmd){.btn .btn-primary}

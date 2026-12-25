@@ -1,216 +1,99 @@
-@import "https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900";
-@import "https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,600;0,800;0,900&display=swap&text=0123456789";
-
 /*-- scss:defaults --*/
+@import url("https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,500;0,700;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap");
 
-$primary-color: #2e7d32;
-$primary-color-dark: #1b5e20;
-$secondary-color: #66bb6a;
-$secondary-color-trans: rgba(102, 187, 106, 0.2);
-$tertiary-color: #81c784;
+// Muted fall oranges. $aggie is CSU's Aggie Orange; it is too light for small
+// text on cream, so links and buttons use the darker $burnt.
+$aggie: #d9782d;
+$burnt: #9c4a12;
+$bark: #43291a;
+$cream: #fdf9f3;
+$sand: #f3e4d2;
 
-$body-bg: #ffffff;
-$body-color: #1b1b1b;
+$primary: $burnt;
+$body-bg: $cream;
+$body-color: #33261e;
+$link-color: $burnt;
+$border-color: $sand;
 
-$footer-bg: $primary-color;
-$footer-fg: white;
+$navbar-bg: $cream;
+$navbar-fg: $bark;
+$navbar-hl: $burnt;
+$footer-bg: $bark;
+$footer-fg: $sand;
 
-$navbar-bg: $body-bg;
-$navbar-fg: $primary-color;
-$navbar-hl: $secondary-color;
-$navbar-font-family: "Raleway";
-
-$headings-font-family: "Raleway";
-$headings-color: $primary-color-dark;
-$font-family-base: "Raleway";
-
-$link-color: $primary-color;
-$link-hover-color: $secondary-color;
-
-$code-block-bg: #f4f4f4;
-$code-color: $body-color;
-$code-border-radius: 5px;
-
-$tabset-border-color: $secondary-color-trans;
-$border-color: $secondary-color-trans;
-
-$pagination-active-bg: $primary-color;
-$pagination-active-color: white;
-$pagination-active-border-color: $primary-color;
+$font-family-sans-serif: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+$headings-font-family: "Bitter", Georgia, serif;
+$headings-color: $bark;
+$headings-font-weight: 700;
+$font-size-base: 1.08rem;
 
 /*-- scss:rules --*/
-
-body {
-  font-family: "Roboto", $font-family-base, sans-serif;
+.navbar {
+  border-top: 6px solid $aggie;
+  border-bottom: 1px solid $sand;
 }
+.navbar-title { font-family: $headings-font-family; font-weight: 700; }
+.navbar .nav-link { font-weight: 600; }
+.navbar .nav-link.active { box-shadow: inset 0 -3px 0 $aggie; }
 
-div.quarto-post .metadata {
-  font-family: "Roboto", $font-family-base, sans-serif;
-}
+h2, .h2 { border-bottom: 2px solid $sand; padding-bottom: .3rem; margin-top: 2.5rem; }
 
-h1, .h1, h2, .h2, h3, .h3 {
-  font-family: "Roboto", $font-family-base, sans-serif;
-  font-weight: 800;
-}
+a:hover { color: $bark; }
+a:focus-visible, summary:focus-visible { outline: 3px solid $aggie; outline-offset: 2px; }
+.btn-primary { font-weight: 600; }
+.btn-primary:hover { color: white; background-color: $bark; border-color: $bark; }
 
-a {
-  color: $link-color;
-  text-decoration: underline;
-}
-a:hover {
-  color: $link-hover-color;
-}
-
-/* Header buttons */
+/* Home */
 div.quarto-about-trestles .about-entity .about-link {
-  background-color: $primary-color;
-  color: white;
+  color: $burnt;
+  background: transparent;
+  border: 1.5px solid $burnt;
   font-weight: 600;
-  border: 1.5px solid $primary-color;
   text-decoration: none;
 }
-
 div.quarto-about-trestles .about-entity .about-link:hover {
-  background-color: $secondary-color;
-  border-color: $secondary-color;
-}
-
-/* Navbar */
-.nav-link {
-  font-weight: 700;
-}
-
-.navbar-dark .navbar-nav .nav-link:hover,
-.navbar-dark .navbar-nav .nav-link:focus {
-  color: $secondary-color;
-}
-
-.nav-link.active {
-  color: $secondary-color !important;
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-
-/* Icon Buttons */
-.icon-link,
-.icon-link-summary {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 4px 6px;
-  margin: 1px;
   color: white;
-  background-color: $primary-color;
-  border-radius: 5px;
-  border: none;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.2);
-  text-decoration: none;
+  background-color: $burnt;
+}
+.quarto-about-trestles .about-image { border-bottom: 6px solid $aggie; }
+
+@media (max-width: 575.98px) {
+  .navbar-brand-container { max-width: none; }
+  .navbar-title { font-size: 1.05rem; }
+  div.quarto-about-trestles .about-entity { width: 100%; padding: 1rem 0 0; }
+  .quarto-about-trestles .about-image { width: 100%; max-width: 20rem; margin: 0 auto; }
+  div.quarto-about-trestles .about-entity .about-links {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: .6rem;
+  }
+  div.quarto-about-trestles .about-entity .about-links .about-link { width: auto; min-width: 0; margin: 0; font-size: 1rem; }
 }
 
-.icon-link:hover,
-.icon-link-summary:hover {
-  background-color: $secondary-color;
-  box-shadow: 0px 10px 15px $secondary-color-trans;
-  transform: translateY(-2px);
+/* Papers and reports */
+.paper {
+  border-left: 4px solid $aggie;
+  padding: .1rem 0 .1rem 1.1rem;
+  margin: 1.6rem 0;
+
+  h3 { font-size: 1.12rem; line-height: 1.4; margin: 0 0 .35rem; }
+  p { margin-bottom: .45rem; }
+}
+details {
+  margin-top: .3rem;
+
+  summary { color: $burnt; font-weight: 600; cursor: pointer; }
+  > p { margin-top: .7rem; }
 }
 
-/* Code blocks */
-pre {
-  background-color: $primary-color-dark;
-  color: white;
-  padding: 0.75rem 1rem;
-  border-radius: $code-border-radius;
-  overflow-x: auto;
-}
-
-/* Tabs */
-.panel-tabset [role="tablist"] {
-  border-bottom: 5px solid $tabset-border-color;
-}
-
-.panel-tabset [role="tab"] {
-  background-color: #ffffff;
-  color: $navbar-bg;
-  border: 1px solid $tabset-border-color;
-  border-radius: 10px;
-  padding: 0.75em 1em;
-  margin: 2px;
-  font-size: 0.85em;
-}
-
-.panel-tabset [role="tab"][aria-selected="true"] {
-  background-color: $navbar-bg;
-  color: $body-bg;
-}
-
-/* Details/Summary toggles */
-details > summary {
-  font-size: 1em;
-  padding: 0.5em 1em;
-  border-radius: 20px;
-  background-color: $code-block-bg;
-  color: $navbar-fg;
-}
-
-/* Tables */
-thead, tbody, tfoot, tr, td, th {
-  border-style: none;
-  padding-bottom: 2px !important;
-}
-
-/* Callouts */
-div.callout-note.callout {
-  border-left-color: $navbar-fg;
-}
-
-div.callout-note.callout-style-default > .callout-header {
-  background-color: $code-block-bg;
-  color: $navbar-fg;
-}
-
-/* Sidebar TOC */
-.sidebar nav[role=doc-toc] ul > li > ul > li {
-  font-size: 0.85em;
-}
-
-/* Blockquotes & Asides */
-aside, .column-margin {
-  color: $tertiary-color;
-  font-size: .825rem;
-}
-
-blockquote {
-  border-left: 0.25rem solid $tertiary-color;
-  font-style: italic;
-  padding-left: 2em;
-  color: $tertiary-color;
-}
-
-/* Images */
-.float-left img {
-  float: left;
-  padding: 5px 10px 5px 0;
-}
-
-.float-right img {
-  float: right;
-  padding: 5px 0 5px 10px;
-}
-
-/* Slide Embeds */
-.golden-ratio-wrapper {
-  position: relative;
+.cv-frame {
   width: 100%;
-  padding-bottom: 61.8%;
-  height: 0;
+  height: 85vh;
+  min-height: 500px;
+  margin-top: 1rem;
+  border: 1px solid $sand;
 }
-.golden-ratio-iframe {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  border: 2px solid $primary-color;
-}
+
+.nav-footer a { color: $sand; }
+.nav-footer a:hover { color: white; }

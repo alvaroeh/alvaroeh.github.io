@@ -1,14 +1,8 @@
 ---
 title: "CV"
 toc: false
-toc-location: left
-preview: images/photo.jpg
-lightbox: true
-execute: 
-  echo: false
-  warning: false
 ---
 
+[Download CV (PDF)](cv.pdf){.btn .btn-primary}
 
-<iframe src="cv.pdf" width="800px" height="600px" frameborder="0"></iframe>
-
+<iframe class="cv-frame" src="cv.pdf" title="Curriculum vitae of Alvaro Espinoza Hernandez"></iframe>

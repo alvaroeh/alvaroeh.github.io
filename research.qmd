@@ -1,198 +1,258 @@
 ---
 title: "Research"
 toc: true
+toc-depth: 2
 toc-location: left
-preview: images/photo.jpg
-lightbox: true
-execute: 
-  echo: false
-  warning: false
 ---
 
-My research focuses on how food retail markets and consumer food decisions interact and contribute to economic outcomes across communities. I also study the role of data infrastructure in supporting evidence-based food policy, including efforts to increase transparency and public access to high-quality datasets through initiatives like [DemocratizingData.ai](https://democratizingdata.ai/).
+I study development, consumer and producer economics. My current work looks at food assistance and food insecurity in the United States. My earlier work covers rural development and migration in Central America, and competition and prices in agrifood value chains.
 
-I use high-resolution data, including scanner data, retail census data, and other micro-level datasets, to study how market structure, firm behavior, and public policy affect consumers, retailers, and researchers.
+## Dissertation research
 
-[Download CV](cv.html){.btn .btn-primary}
+::: {.paper}
+### Do SNAP Households Treat Benefits as Food Money? Mental Accounting, Sugary-Drink Restrictions, and Who the Restrictions Reach
 
----
+Two chapters, in progress.
 
-# Food Retail Markets, Competition, and Food Access
+Uses the Numerator household purchase panel, staggered difference-in-differences and nonparametric random coefficients demand models.
+:::
 
-This area of my research examines food retailer competition, pricing, and variation in the food options available across communities. Much of this work focuses on the changing food retail landscape, including dollar stores, food deserts, retail markups, store profitability, and public policies that influence food access.
+::: {.paper}
+### Universal School Meals and Food Insufficiency in the US Using the Household Pulse Survey
 
-## Selected publications
+In progress.
 
-**Dollar-Store Impact on Local Labor Markets and Retail Activity**  
-Chenarides, L., T. J. Richards, Z. Rutledge, and J. Pender. 2025. *Food Policy*.  
-[Published version](https://doi.org/10.1016/j.foodpol.2025.102827)
+Uses machine learning methods for causal inference with observational data.
+:::
 
-**Retail Markups and Discount-Store Entry**  
-Chenarides, L., M. I. Gomez, T. J. Richards, and K. Yonezawa. 2023. *Review of Industrial Organization*.  
-[Published version](https://doi.org/10.1007/s11151-023-09926-w)
+## Work in progress
 
-**Dynamic Model of Entry: Dollar Stores**  
-Chenarides, L., M. Çakir, and T. J. Richards. 2023. *American Journal of Agricultural Economics*.  
-[Published version](https://doi.org/10.1111/ajae.12404)
+::: {.paper}
+### Potential undermeasurement of food insecurity prevalence among adults 50+ in the CPS-FSS
 
-**Food Retail Profits, Competition, and the Great Recession**  
-Cleary, R. O., and L. Chenarides. 2022. *Agribusiness: An International Journal*.  
-[Published version](https://doi.org/10.1002/agr.21743)
+With A. Bonanno.
 
-**Dollar Stores and Food Deserts**  
-Chenarides, L., C. Cho, R. M. Nayga, Jr., and M. R. Thomsen. 2021. *Applied Geography*.  
-[Published version](https://doi.org/10.1016/j.apgeog.2021.102497)
+Part of the project “Causes and Consequences of Adult Food Insecurity in At-Risk Populations: Persistency, Mortality and Sampling Using the Health and Retirement Study (HRS) Panel”.
+:::
 
-**If You Build Them…Will it Matter? Food Stores’ Presence and Perceived Barriers to Purchasing Healthy Foods in the Northeastern U.S.**  
-Chenarides, L., A. Bonanno, and A. Palmer. 2020. *Applied Economic Perspectives and Policy*.  
-[Published version](https://doi.org/10.1002/aepp.13098)
+## Working papers
 
-**Documenting the Link between Poor Food Access and Less Healthy Product Assortment across the U.S.**  
-Chenarides, L., and E. C. Jaenicke. 2018. *Applied Economic Perspectives and Policy*.  
-[Published version](https://doi.org/10.1093/aepp/ppy018)
+::: {.paper}
+### Integrated Value Chain Interventions in Vulnerable Settings: Evidence from Guatemala
 
-**Store Formats, Market Structure, and Consumers’ Food Shopping Decisions**  
-Volpe, R. J., III, E. C. Jaenicke, and L. Chenarides. 2018. *Applied Economic Perspectives and Policy*.  
-[Published version](https://doi.org/10.1093/aepp/ppx033)
+Ceballos, F., A. Espinoza Hernandez, M. A. Hernandez, and C. Paz. 2026. IFPRI Discussion Paper 2458. Under review at *Food Policy*.
 
-**Store Profitability and Public Policies to Improve Food Access in Non-Metro U.S. Counties**  
-Cleary, R. O., A. Bonanno, L. Chenarides, and S. J. Goetz. 2018. *Food Policy*.  
-[Published version](https://doi.org/10.1016/j.foodpol.2017.12.004)
+[Paper](https://hdl.handle.net/10568/186301)
 
-## Working papers and ongoing research
+<details>
+<summary>Summary</summary>
 
-**Market Structure and Price Markups in Food Retail**  
-Chenarides, L., J. Lowrey, R. J. Volpe, and A. Okrent.
+This paper evaluates a regional value chain project in Guatemala that combined support for agricultural production, market access and nutrition-sensitive practices, using surveys of beneficiary and control households in 2019 and 2022. Impacts over the evaluation period were relatively modest. The project contributed to some agricultural diversification, fewer episodes of moderate or severe food insecurity, and better weight-for-height among children. There were no broader improvements in household expenditures, dietary diversity or longer-term child nutrition.
 
-**Food Retailer Pricing Behavior Under Anti-Price Gouging Laws: Evidence from Scanner Data**  
-Chenarides, L., and T. J. Richards.
+</details>
+:::
 
-**Dollar Stores, SNAP, and Food Access**  
-Chenarides, L., and C. Ambrozek.
+::: {.paper}
+### The Role of Market Concentration in the Agrifood Industry
 
----
+Hernandez, M. A., A. Espinoza, M. L. Berrospi, K. Deconinck, J. Swinnen, and R. Vos. 2023. IFPRI Discussion Paper 2168.
 
-# Consumer Food Choices and Market Trends
+[Paper](https://doi.org/10.2499/p15738coll2.136567)
 
-This area of my research studies how consumers respond to changing food products, market disruptions, supply chain shocks, public health events, and food trends. Topics include plant-based foods, COVID-19 food behavior, fruit and vegetable markets, urban agriculture, and food safety compliance.
+<details>
+<summary>Abstract</summary>
 
-## Selected publications
+The role of market concentration and potential market power exertion in the agrifood industry is a topic of longstanding interest and concern to policymakers, stakeholders, and researchers. This study provides a comprehensive overview of recent trends in market concentration upstream, midstream, and downstream the agrifood industry at the global, regional, and country level, and assesses how and to what extent concentration could be affecting market conduct and performance of food systems in developed and developing countries.
 
-**Relationship between Knowledge and Compliance with Safety Measures: Evidence from COVID-19**  
-Cetik, N., C. Grebitus, and L. Chenarides. 2025. *Applied Economic Perspectives and Policy*.  
-[Published version](https://doi.org/10.1002/aepp.70031)
+The analysis additionally discusses, to the extent detectable, implications of concentration, including vertical and horizontal integration that favor concentration, for food security and nutrition and environmental sustainability. While market concentration in the agrifood industry has increased across most segments, the evidence on market power exertion is inconclusive. Several knowledge and data gaps are identified and additional research is necessary to derive more general conclusions and policy recommendations.
 
-**Grocery Stockouts and Seller Performance in Amazon’s Marketplaces**  
-Etumnu, C., L. Chenarides, and E. C. Jaenicke. 2025. *Agribusiness*.  
-[Published version](https://doi.org/10.1002/agr.22051)
+</details>
+:::
 
-**Consumer Spending on Plant-Based Meat Alternatives**  
-Chenarides, L., J. Cuffey, W. Li, S. Zhao, and B. Adamo. 2024. *Choices*.  
-[Published version](https://shorturl.at/WAANF)
+::: {.paper}
+### Internal Migration Propensity Index (i-MPI) for Guatemala and Honduras: A Tool to Estimate the Household-Level Likelihood of Domestic Migration
 
-**Consumer Spending Patterns for Plant-Based Meat Alternatives**  
-Cuffey, J., L. Chenarides, W. Li, and S. Zhao. 2022. *Applied Economic Perspectives and Policy*.  
-[Published version](https://doi.org/10.1002/aepp.13280)
+Ceballos, F., M. A. Hernandez, and A. Espinoza Hernandez. 2023. Working paper.
 
-**A Calibrated Choice Experiment Method**  
-Chenarides, L., C. Grebitus, J. L. Lusk, and I. Printezis. 2022. *European Review of Agricultural Economics*.  
-[Published version](https://doi.org/10.1093/erae/jbac011)
+[PDF](files/internal-migration-propensity-index.pdf)
 
-**COVID-19 Impact on Fruit and Vegetable Markets: One Year Later**  
-Chenarides, L., T. J. Richards, and B. Rickard. 2021. *Canadian Journal of Agricultural Economics*.  
-[Published version](http://doi.org/10.1111/cjag.12272)
+<details>
+<summary>Abstract</summary>
 
-**Food Consumption Behavior During COVID-19**  
-Chenarides, L., C. Grebitus, J. Lusk, and I. Printezis. 2021. *Agribusiness: An International Journal*.  
-[Published version](http://dx.doi.org/10.1002/agr.21679)
+Worldwide, the large majority of migration occurs internally, with people relocating domestically within their country of origin. From a policy perspective, anticipating such migration decisions can be useful for targeting development programs and interventions, or as a monitoring tool, to capture the migration ‘sentiment’ among specific groups of interest. This paper describes the construction of an internal Migration Propensity Index (i-MPI) for Guatemala and Honduras, building on the existing MPI to predict external or cross-border migration available for these countries. The i-MPI aims to objectively measure and track the probability of individuals in a household of permanently migrating to a different location within their country, based on a small subset of household indicators and conditions that highly correlate with the (latent) decision to migrate domestically and, combined, best predict internal migration at the household level. The i-MPI avoids questions about migration intentions, which may be culturally sensitive, prone to misreporting, and difficult to monitor over time. Alternatively, it relies on a concise, reliable, and statistically-robust scoring index obtained from indirect indicators highly associated with migration decisions that are simple and easy to collect in the field. The paper describes the data and methodological approach to derive the index and presents the final i-MPI questionnaires, including a set of accompanying tools to implement it in the field.
 
-**Who Practices Urban Agriculture? An Empirical Analysis of Participation Before and During the COVID-19 Pandemic**  
-Chenarides, L., C. Grebitus, J. Lusk, and I. Printezis. 2021. *Agribusiness: An International Journal*.  
-[Published version](http://dx.doi.org/10.1002/agr.21675)
+</details>
+:::
 
-**COVID-19 and Food Supply Chains**  
-Chenarides, L., M. Manfredo, and T. J. Richards. 2021. *Applied Economic Perspectives and Policy*.  
-[Published version](https://doi.org/10.1002/aepp.13085)
+::: {.paper}
+### Feed the Future Guatemala Value Chains Project: Summary of Impact Evaluation Study
 
-**Consumers’ Perception of Urban Agriculture: An Exploratory Study**  
-Grebitus, C., L. Chenarides, R. Muenich, and A. Mahalov. 2020. *Frontiers in Sustainable Food Systems*.  
-[Published version](https://doi.org/10.3389/fsufs.2020.00079)
+Hernandez, M. A., F. Ceballos, C. Paz, and A. Espinoza. 2023. IFPRI project brief.
 
-## Working papers and ongoing research
+[Brief](https://doi.org/10.2499/p15738coll2.137042)
 
-**Supply Chain Resilience and Food Supply Chains**  
-Manfredo, M., S. Webster, T. J. Richards, and L. Chenarides.
+<details>
+<summary>Abstract</summary>
 
-**Inventory Competition and the Cost of a Stockout**  
-Richards, T. J., S. F. Hamilton, E. Rabinovich, and L. Chenarides.
+Guatemala experiences high and continued chronic malnutrition and poverty rates, with a particular concentration around predominantly rural and indigenous areas in the Western Highlands. Agricultural development is similarly low in the region, with farmers generally cultivating small landholdings, showing low agricultural productivity, and having limited ability for capital investment and an overall lack of market opportunities, combined with a relatively weak government support.
 
-**Using Modern Portfolio Theory to Optimize Farmers Market Activity**  
-David, R., L. Chenarides, and M. Mallory.
+The study evaluates three-year impacts on several outcomes linked to food security, nutrition, and livelihoods among Project beneficiaries, based on household data collected in November-December of 2019 and 2022. Special attention is placed to assessing effects on nutritional indicators for children, household dietary diversity, food insecurity experiences, per capita daily expenditures, intention to emigrate, and crop diversity. In addition, the study explores potential heterogeneous impacts distinguishing by Implementing Partner (Popoyan, FEDECOCAGUA) and by type of treatment received (i.e., participation in training activities linked to agricultural productivity and income generation, market access, and nutrition and food security).
 
----
+</details>
+:::
 
-# Data Democratization and Evidence-Based Policy
+## Agrifood value chains in Chile
 
-This area of my research studies how access to data, research infrastructure, and publication systems affect the questions researchers can ask and the evidence available for public policy. This work includes data linkages, evidence-based policymaking, machine learning, federal data infrastructure, and open-access publication models.
+These working papers were written at Chile's Bureau of Agricultural Studies and Policy (ODEPA) and are in Spanish.
 
-## Selected publications
+::: {.paper}
+### The candeal wheat price index influence in the dry pasta value chain in Chile
 
-**Data-Usage Descriptors as Search Metadata: The Case of Food Security Data and the National Data Platform**  
-Chenarides, L., R. Ladislau, M. Parashar, D. Hook, S. Porter, and J. Lane. 2026. *Nature: Scientific Data*.
-[Published version](https://doi.org/10.1038/s41597-026-07753-8)
+Farías, C., G. Fernández, and A. Espinoza. 2019. ODEPA.
 
-**A Review of Data Linkages for Policy-Informing Research in Food and Agricultural Economics**  
-Chenarides, L., A. S. Hanks, J. Berard, A. Carlson, G. Davis, and A. Finaret. 2025. *Food Policy*.  
-[Published version](https://doi.org/10.1016/j.foodpol.2025.102996)
+[PDF (in Spanish)](https://www.odepa.gob.cl/wp-content/uploads/2019/03/Indicador2018rev6.pdf)
 
-**Machine Learning in Applied Economics and Agribusiness: Emerging Applications and Integration with Traditional Methods**  
-Maruejols, L., X. Yu, and L. Chenarides. 2025. *International Food and Agribusiness Management Review*.  
-[Published version](https://doi.org/10.22434/ifamr.0001)
+<details>
+<summary>Abstract</summary>
 
-**Federal Economic Data on Local and Regional Food Producers**  
-Bauman, A., B. B. R. Jablonski, D. A. Yeh, L. Chenarides, and D. Thilmany McFadden. 2024. *Journal of the Agricultural and Applied Economics Association*.  
-[Published version](https://doi.org/10.1002/jaa2.131)
+This study is part of a series of working papers that analyze relevant agrifood value chains in Chile using time series analysis and cointegration methods.
 
-**Creating Engagements: Bringing the User into Data Democratization**  
-Chenarides, L. 2024. *Harvard Data Science Review*.  
-[Published version](https://doi.org/10.1162/99608f92.24c26aa9)
+This paper presents a complete characterization of the dry pasta value chain in Chile. Upstream, the agents that participate in commercialization of *durum* wheat, their accessibility to international trade and the degree of linkage with the wheat price index as a referential indicator established in Chile since 2013 based in international wheat prices, and used by large processors to buy to local producers of the grain. Likewise, this analysis extends downstream, to the dry pasta manufacturing industry, since *durum* wheat is the main raw input for these foods.
 
-**An Outlook on Evidence-Based Policymaking**  
-Chenarides, L., A. Hanks, A. Finaret, A. Carlson, and G. Davis. 2024. *Choices*.  
-[Published version](https://shorturl.at/hgdGc)
+A review of the main exporting countries is carried out, both for *durum* wheat and pasta and spaghetti, to assess the influence of international markets that could be relevant in determining the prices from foreign trade operations.
 
-**Grand Challenge: To Ensure That All People Have Safe, Affordable, Accessible, and Acceptable Food for Leading a Healthy and Active Life**  
-Wilson, N., L. Chenarides, J. Kolodinsky, and K. Boys. 2024. *Choices*.  
-[Published version](https://shorturl.at/nK9vt)
+Subsequently, an assessment of the price index for *durum* wheat consider the objectives defined in its initial design, namely: increased transparency for the agents that participate in the purchase process and if it corresponds to the formation of a competitive market price. In this section, national and international prices of *durum* wheat, pasta and spaghetti are used to assess the degree of linkage between them, testing the existence of an integrated global market for these products. The hypotheses proposed are (i) that the referential indicator of national *durum* wheat does not reflect the international price of the grain, (ii) that there is an international market for *durum* wheat integrated into prices; (iii) that the price of products derived from *durum* wheat (pasta and spaghetti) have a structural relationship with the price of the raw material and, (iv) that the international market for pasta and spaghetti disciplines the internal prices of these products.
 
-## Working papers and ongoing research
+Econometric techniques are applied to the price series stochastic processes to evaluate linear associations between them and non-stationary time series cointegration tests are performed to determine the plausibility of the hypotheses.
 
-**The Economic Trade-offs between Subscription-Based and Open-Access Publication Models**  
-Bryan, C., L. Chenarides, J. I. Lane, and M. Wang.
+Finally, a discussion is presented on alternative sources of market information to support the national commercialization of *durum* wheat for local producers.
 
----
+</details>
+:::
 
-# Teaching and public-facing scholarship
+::: {.paper}
+### Updated price transmission relationships in the wheat-flour-bread value chain in Chile
 
-Some of my work also focuses on teaching, experiential learning, and public-facing communication.
+Farías, C., A. Espinoza, and G. Fernández. 2019. ODEPA.
 
-**Integrating Experiential Learning into a Systems Framework: An Application to Promote Food Deserts and Food Access Concepts Among College Students**  
-Shaw-Hughner, R., C. Dumitrescu, L. Chenarides, C. Wharton, and G. Lacagnina. 2021. *Applied Economics Teaching Resources*.
-[Published version](https://ageconsearch.umn.edu/record/316504/files/AETR_2020_039RRRPDF_v3.pdf)
+[PDF (in Spanish)](https://www.odepa.gob.cl/wp-content/uploads/2019/02/articulo-harina_trigo2019.pdf)
 
-**Using a Sensory Learning Framework to Design Effective Curricula: Evidence from Indigenous Nutrition Education Programs**  
-Green, K., and L. Chenarides. 2020. *Sustainability*.  
-[Published version](https://doi.org/10.3390/su12177077)
+<details>
+<summary>Abstract</summary>
 
-**Are dollar stores the villains they’ve been made out to be?**  
-Chenarides, L. 2022. *Fast Company*.  
-[Article](https://www.fastcompany.com/90780087/are-dollar-stores-the-villains-theyve-been-made-out-to-be)
+This study is part of a series of working papers that assess relevant agrifood value chains in Chile using time series analysis and cointegration methods.
 
-**Dollar Store: Friend or Foe?**  
-Chenarides, L. 2019. *Arizona Food Industry Journal*.
+The objective of the paper is to analyze the behavior of the price of wholesale wheat flour, in order to understand its relationship with the related market for its main input: wheat *triticum aestivum*; and the recent changes observed in the link between the prices of both products.
 
----
+Production and sale of wheat flour is part of the wheat-flour-bread supply value chain; where flour is an input for the bakery industry and wheat is the main input from which flour for baking is extracted. According to what is analyzed in this paper, and from a historical perspective, there has always been a close relationship between the price of wheat flour and the price of its main input, basically because wheat has represented over three quarters of the flour production cost and both products face markets open to foreign trade.
 
-# Full publication list
+However, in the last five years the figures of the price indices issued by the Statistical Agency (INE) for both products have shown dissimilar behaviour. Specifically, it has been observed: (i) a change in the behavior of the price of wheat flour with respect to its relationship and usual trend with the price of wheat, and (ii) a stabilization of the price of wheat flour that is evidenced by slight variations in recent years.
 
-For a complete and current list of publications, working papers, grants, and presentations, please see my [CV](cv.html).
+Under this scenario, the motivation is understand the factors that could be shaping changes in the operation of this chain, evidenced in their price relationships. For this purpose, first we present a review of the historical series of the wheat flour and wheat price indices, from INE, which support the aforementioned appreciations. Next, we assess the industry based on the public information available, to continue with the representation and analysis of price transmission relationships of the wheat-flour-bread chain. Finally, we conclude with an analysis of the possible factors that could be influencing a change in the functioning of the markets of this relevant industry in Chile.
+
+</details>
+:::
+
+::: {.paper}
+### The rice value chain in Chile
+
+Espinoza, A., and C. Farías. 2018. ODEPA.
+
+[PDF (in Spanish)](https://www.odepa.gob.cl/wp-content/uploads/2018/02/ARROZ2018Final.pdf)
+
+<details>
+<summary>Abstract</summary>
+
+The purpose of this study is to characterize and analyze the markets of rice in Chile, distinguishing the participating agents and differentiated products, understanding market operation with the use of available information and applied econometric analysis.
+
+Domestic production of paddy rice, the wholesale market for processed rice and also the retail markets at the consumer level are analyzed, based on market data from various public sources in Chile (INE, Cotrisa, ODEPA), and individual data provided on the production and yields obtained from harvests of small farmers, main suppliers of large local manufacturers of rice products. Similarly, the records of imports of rice products made by national companies was analyzed, information provided by the National Customs Service. Meetings and interviews were held with representatives of the industry, retail and farmers, and articles and reports from different researchers and specialists were reviewed.
+
+Regarding competition analysis from demand side, the focus is on the markets at the consumer level, with an analysis of the prices of the main rice products based on information from the retail distribution link. The analysis provide evidence to identify the relevant market for the different rice products from the consumer perspective.
+
+On the supply market for paddy rice at the national level, which constitutes the raw material acquired by the processing industry, assessment of the consistency between the value of imports and the referential indicator of Alternative Import Cost (CAI) of processed rice is performed. This indicator has been used as a reference for the cost of raw inputs in purchases of national paddy rice acquisition markets since its creation in 2009 to improve market transparency, and the analysis aims to evaluate its validity as predictor of effective value of imports.
+
+Several hypothesis are tested as if companies behave in a competitive context or engage in purchasing power exertion, and different scenarios are studied based on local production and yield performance information, which allows to rationalize market data according to competitive assumptions.
+
+These analyzes are carried out with the help of methods that allow testing hypotheses about the long-term relationships between the price series and estimating the equilibrium adjustment speed in those cases in which their behavior can be described by a model that represents its long-term behavior.
+
+</details>
+:::
+
+::: {.paper}
+### Price transmission in the beef industry in Chile
+
+Farías, C., A. Espinoza, and J. Giacomozzi. 2016. ODEPA.
+
+Presented at the IAAE Inter-Conference Symposium and V Congreso Regional de Economía Agraria, Talca, Chile, October 2017.
+
+[PDF (in Spanish)](https://www.odepa.gob.cl/wp-content/uploads/2017/12/cadenaCarneBovina.pdf)
+
+<details>
+<summary>Abstract</summary>
+
+This study analyzes the price transmission process in the beef chain in Chile, using time series analysis and cointegration methods. We present a background of the industry, in which the relevant participation of imports in the availability of meat for national consumption stands out. Commercial transactions, from the primary level to the retail distribution level, carried out in the markets made possible to have the necessary information for price transmission analysis using a vertical perspective, along the value chain, based on the expected relationship between inputs, products at the wholesale level and final ready-to-cook products.
+
+The analysis presented in this document support the hypothesis that the beef chain in Chile would be integrated through their prices, and that this integration substantively includes the imported products, which corresponds mainly to ready-to-cook meat products (meat in pieces) from Mercosur countries. The results of the estimated models are indicative that in addition to the existence of price transmission, it is high and consistent with expectations. Thus, in an open market, with high volumes of imported products such as beef in Chile, the agents in the chain must continue to face the strong incidence of foreign competition that will certainly continue in the future.
+
+The implications of these results, observing the regional livestock context in which Chile is immersed, suggest the development of strategies focused on the search for differentiation, special brands and quality seals that attract consumer demand, which will generate greater value, at the same time that they will make it possible to face the competition in more appropriate strategic terms, based on a differentiation by quality or specific characteristics of the national product. Likewise, the background information analyzed allows us to account for the existence of a wholesale distribution market for ready-to-cook meat products that is currently not well represented in the statistics available for the industry, which makes it recommendable that efforts be devoted to gather frequently updated price information of the products that are traded in this market.
+
+</details>
+:::
+
+::: {.paper}
+### Measures of competitiveness in Chilean wine exports
+
+With C. Buzzetti, T. Merino, and S. Banfi. 2016. ODEPA.
+
+[PDF (in Spanish)](https://www.odepa.gob.cl/wp-content/uploads/2017/12/competitividadVino.pdf)
+:::
+
+## Book chapters
+
+::: {.paper}
+### Food markets, bargaining asymmetries and trade practices
+
+Farías, C., and A. Espinoza. 2017. In *Agricultura Chilena: Reflexiones y Desafíos al 2030*, chapter 14, pp. 229–262. ODEPA.
+
+[Chapter (in Spanish)](https://www.odepa.gob.cl/wp-content/uploads/2018/01/negociacion15parte.pdf) · [Book (in Spanish)](https://www.odepa.gob.cl/wp-content/uploads/2018/01/ReflexDesaf_2030-1.pdf)
+
+<details>
+<summary>Abstract</summary>
+
+The performance of production and marketing chains of agricultural and forestry products, and the quality of interactions and commercial relationships in the market environment constitutes both an objective of efficiency and a necessity for the progress and sustainability of agricultural activities.
+
+This article, published in a volume that discusses advances and challenges in agricultural markets and food policy in the context of Chile, present a review of comparative international experiences in the assessment of unfair trade practices in particular in food, agricultural and forestry markets and the institutional arrangements and legal and conceptual frameworks dedicated to tackle the undesired consequences.
+
+</details>
+:::
+
+::: {.paper}
+### Market transparency in agrifood value chains
+
+With C. Farías. 2017. In *Agricultura Chilena: Reflexiones y Desafíos al 2030*. ODEPA.
+
+[Book (in Spanish)](https://www.odepa.gob.cl/wp-content/uploads/2018/01/ReflexDesaf_2030-1.pdf)
+:::
+
+## Master's thesis
+
+::: {.paper}
+### Demand for differentiated varieties of rice and impacts on retailer and manufacturer profits
+
+M.Sc. in Applied Economics, University of Chile, 2018. Advisor: Prof. Carlos Noton N.
+
+[Summary (1 page)](files/msc-thesis-summary.pdf) · [Full version](files/msc-thesis-full.pdf) · [University repository (in Spanish)](https://repositorio.uchile.cl/handle/2250/168680)
+
+<details>
+<summary>Abstract</summary>
+
+Preferences for characteristics of rice products in the market equilibrium generate large effects on profits of retail distributors and manufacturers, in the context of a market with differentiated products due to rice varieties, origins, private labels and large national brands of recognized manufacturers.
+
+A structural nonparametric random coefficients model using retail transactional data is estimated for demand. On the supply side, information on marginal costs for manufacturers and wholesale prices for retailers provide reliable information to estimate profits using a canonical Nash-Bertrand competition model.
+
+Evidence of heterogeneity in preferences for product attributes influences substitution patterns. The counterfactual market equilibrium scenarios analyzed by the model provide economic justification for organizational characteristics of this industry in Chile, such as the interest of manufacturers to provide incentives and sign contracts with farmers that produce local varieties of rice, and the entry of retailers into the market for this product in recent years, with their own private label brands in the segment that has the most preferred characteristics.
+
+Research findings question the use of the price of varieties of imported origin that national brands companies use to value the purchase of the *paddy rice* from local farmers, since it is not related to the market premium due to demand preferences for that variety.
+
+</details>
+:::

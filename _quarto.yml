@@ -6,64 +6,54 @@ project:
     browser: true
   render:
     - "*.qmd"
-    - "!lectures/**"
   resources:
-    - "content/"
-    - "css"
-    - "static/"
+    - cv.pdf
+    - "files/"
     - "images/"
-    - "lectures/rendered/AREC222-2026-10-13.html"
-    - "lectures/rendered/AREC222-2026-10-13_files/"
-    - "lectures/rendered/FSHN455-500-2026-10-14.html"
-    - "lectures/rendered/FSHN455-500-2026-10-14_files/"
-    - "lectures/rendered/styles/"
-    - CNAME
+    - "css/academicons/"
 
 website:
-  title: "laurenchenarides.com"
-  description: "The academic website of Alvaro Espinoza"
-  image: images/photo.png
-  site-url: https://www.laurenchenarides.com
-  repo-url: https://github.com/laurenchenarides/website
+  title: "Alvaro Espinoza H."
+  description: "Academic website of Alvaro Espinoza H., applied economist and PhD student at Colorado State University"
+  image: images/photo.jpg
+  site-url: https://alvaroeh.github.io/website
+  repo-url: https://github.com/alvaroeh/website
   search:
     location: navbar
     type: overlay
   back-to-top-navigation: false
-  open-graph:
-    site-name: laurenchenarides.com
+  open-graph: true
   navbar:
     right:
       - text: "About"
         href: bio.qmd
       - text: "Research"
         href: research.qmd
-      
+      - text: "Policy Reports"
+        href: reports.qmd
+      - text: "Teaching"
+        href: teaching.qmd
       - text: "CV"
         href: cv.qmd
-      # - text: "Podcast"
-      #  href: podcast.qmd
-      # - text: "Teaching"
-      #  href: teaching.qmd
-      # - text: "Workshops"
-      #  href: workshops.qmd
-      # - text: "Media"
-      #  href: media.qmd
-      # - text: "The Consortium"
-      #   href: center.qmd
-      # - text: "Lab"
-      #   href: lab.qmd
-      # - text: "Projects"
-      #   href: projects.qmd
   page-footer:
-    center:
-      - text: "<a href='cv.html'>CV</a> &nbsp;<a href='https://alvaroeh.github.io' target='blank'><i class='bi bi-github'></i></a> &nbsp;<a href='https://www.linkedin.com/in/alvaroeh18/' target='blank'><i class='bi bi-linkedin'></i></a> &nbsp;<a href='https://scholar.google.com/citations?hl=en&user=fDPIi2MAAAAJ' target='blank'><i class='ai ai-google-scholar fa-lg'></i></a> &nbsp;<a href='https://orcid.org/0009-0005-2462-5499' target='blank'><i class='ai ai-orcid fa-lg'></i></a><br>Site made with <i class='bi bi-heart-fill'></i>, <a href='https://github.com/alvaroeh' target='_blank'><i class='bi bi-git'></i></a>, and <a href='https://quarto.org/' target='_blank'><img src='https://quarto.org/favicon.png' width=12> quarto</a><br>© 2026 Alvaro Espinoza"
+    left: "© 2026 Alvaro Espinoza H."
+    center: "Made with [Quarto](https://quarto.org/) · [Template credits](https://github.com/alvaroeh/website#credits)"
+    right:
+      - icon: envelope
+        href: mailto:a.espinozahernandez@colostate.edu
+        aria-label: Email
+      - icon: github
+        href: https://github.com/alvaroeh
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/alvaroeh18/
+        aria-label: LinkedIn
 
 format:
   html:
     theme: [default, css/theme.scss]
+    css: css/academicons/css/academicons.min.css
     anchor-sections: true
     smooth-scroll: true
     link-external-newwindow: true
     link-external-icon: false
-    # This is to include fontawesome and academic icons in the headers:
-    include-in-header: "_includes/header.html"

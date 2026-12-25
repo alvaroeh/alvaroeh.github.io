@@ -1,0 +1,53 @@
+---
+title: "Policy Reports"
+toc: false
+---
+
+Before my PhD, I contributed to evaluations and studies for public institutions in Chile. The reports are in Spanish.
+
+::: {.paper}
+### Capacity and prospective demand for the reform of the Juvenile Justice Social Reintegration Service
+
+Ministry of Justice and Human Rights and Inter-American Development Bank, 2021. Technical Cooperation CH-T1215.
+
+I led a team of three. We forecast demand for the program from administrative data and surveyed prosecutors and judges.
+
+[Report, parts 1 and 2](files/juvenile-justice-report-parts-1-2.pdf) · [Report, part 3](files/juvenile-justice-report-part-3.pdf) · [Ministry summary](https://www.minjusticia.gob.cl/media/2022/09/Estudio_via_glosa_presupuestaria_Cooperacion_Tecnica_BID_en_marco_de_la_preparacion_a_la_reforma_ReinsercionSocialJuvenil.pdf)
+:::
+
+::: {.paper}
+### Evaluation of agricultural development credit programs
+
+Ministry of Finance Budget Office, 2021.
+
+As a member of the external evaluation panel, I worked on program design, targeting of small farmers and performance indicators.
+
+[Final report](https://www.dipres.gob.cl/597/articles-244174_informe_final.pdf) · [Executive summary](https://www.dipres.gob.cl/597/articles-244174_r_ejecutivo_institucional.pdf)
+:::
+
+::: {.paper}
+### Evaluation of public school infrastructure renovation and maintenance programs
+
+Ministry of Finance Budget Office, 2020.
+
+As a member of the external evaluation panel, I worked on cost-benefit analysis and targeting with school infrastructure data.
+
+[Final report](https://www.dipres.gob.cl/597/articles-205704_informe_final.pdf) · [Executive summary](https://www.dipres.gob.cl/597/articles-205704_r_ejecutivo_institucional.pdf)
+:::
+
+::: {.paper}
+### Methodology for school accountability and education quality assessment in contexts of inequality
+
+Ministry of Education and Education Quality Assurance Agency, 2013.
+
+I contributed research and project management to the education quality index used to classify schools by performance.
+
+[Final report (8.7 MB)](files/school-accountability-report-2013.pdf) · [Official decree](https://bcn.cl/3egtr)
+
+<details>
+<summary>More about this project</summary>
+
+Contribution in research and project management tasks for a large scale project in the chilean Ministry of Education. Products: (i) Development of an econometric methodology (education quality index) for school accountability, based on standardized tests of educational attainment, non-cognitive skills and socioeconomic characteristics of students; (ii) Assessment of accountability measures, in terms of the pressure-support trade-off, incentives and desired outcomes of educational reform; and (iii) Classification of schools (*"Categorias de Desempeño"*) and production of reports by establishment, districts and regional information synthesis for the [Educational Quality Assurance Agency of Chile](https://www.agenciaeducacion.cl), to design intervention plans in schools with the purpose of guiding educational improvement and inform the local communities and parents.
+
+</details>
+:::
