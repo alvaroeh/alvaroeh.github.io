@@ -12,7 +12,9 @@ toc-depth: 2
 toc-location: left
 ---
 
-I study development, consumer and producer economics. My current work looks at food assistance and food insecurity in the United States. My earlier work covers rural development and migration in Central America, and competition and prices in agrifood value chains.
+My research interests are food and agricultural policy, consumer economics, economic development, and the industrial organization of food markets. Current topics include SNAP and sugary-drink restrictions, universal school meals, the measurement of food insecurity, and value chain interventions in Central America.
+
+My earlier work covers migration in Central America, and competition and prices in agrifood value chains.
 
 ## Dissertation research
 

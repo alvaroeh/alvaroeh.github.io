@@ -31,7 +31,9 @@ about:
 
 ### Welcome to my personal website!
 
-I am an applied economist, dog father, cyclist, and PhD student in the Department of Agricultural and Resource Economics at Colorado State University. My research interests are development, consumer and producer economics.
+I am an applied economist, dog father, cyclist, and PhD student in the Department of Agricultural and Resource Economics at Colorado State University.
+
+My research interests are food and agricultural policy, consumer economics, economic development, and the industrial organization of food markets. Current topics include SNAP and sugary-drink restrictions, universal school meals, the measurement of food insecurity, and value chain interventions in Central America.
 
 Please visit my [research](research.qmd) page, read more [about me](bio.qmd), or [get in touch](bio.qmd#lets-talk) if you are interested in collaborating or learning more about my work.
 
