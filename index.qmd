@@ -6,7 +6,7 @@ open-graph:
   description: "Alvaro Espinoza Hernandez is an applied economist and PhD student in Agricultural and Resource Economics at Colorado State University."
 include-in-header: _person-schema.html
 image: images/photo.jpg
-image-alt: "Alvaro Espinoza on a rocky summit with forested mountains behind"
+image-alt: "Alvaro Espinoza Hernandez wearing round glasses and a green jacket, with trees in the background"
 about:
   template: trestles
   image-shape: rounded
