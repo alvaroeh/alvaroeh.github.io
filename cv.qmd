@@ -1,5 +1,8 @@
 ---
 title: "CV"
+description-meta: "Curriculum vitae of Alvaro Espinoza Hernandez, applied economist and PhD student at Colorado State University."
+open-graph:
+  description: "Curriculum vitae of Alvaro Espinoza Hernandez, applied economist and PhD student at Colorado State University."
 toc: false
 ---
 

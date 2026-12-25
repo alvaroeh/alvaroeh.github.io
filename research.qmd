@@ -1,5 +1,8 @@
 ---
 title: "Research"
+description-meta: "Research by Alvaro Espinoza Hernandez on food assistance, food insecurity, rural development, migration and agrifood markets, with links to papers."
+open-graph:
+  description: "Research by Alvaro Espinoza Hernandez on food assistance, food insecurity, rural development, migration and agrifood markets, with links to papers."
 toc: true
 aliases:
   - /posts/

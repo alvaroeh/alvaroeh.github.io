@@ -15,8 +15,8 @@ project:
     - "css/academicons/"
 
 website:
-  title: "Alvaro Espinoza H."
-  description: "Academic website of Alvaro Espinoza H., applied economist and PhD student at Colorado State University"
+  title: "Alvaro Espinoza Hernandez"
+  description: "Academic website of Alvaro Espinoza Hernandez, applied economist and PhD student at Colorado State University"
   image: images/photo.jpg
   site-url: https://alvaroeh.github.io
   repo-url: https://github.com/alvaroeh/alvaroeh.github.io
@@ -38,7 +38,7 @@ website:
       - text: "CV"
         href: cv.qmd
   page-footer:
-    left: "© 2026 Alvaro Espinoza H."
+    left: "© 2026 Alvaro Espinoza Hernandez"
     center: "Made with [Quarto](https://quarto.org/) · [Template credits](https://github.com/alvaroeh/alvaroeh.github.io#credits)"
     right:
       - icon: envelope

@@ -1,5 +1,8 @@
 ---
 title: "Policy Reports"
+description-meta: "Policy evaluations and studies Alvaro Espinoza Hernandez contributed to for public institutions in Chile, on education, juvenile justice and farm credit."
+open-graph:
+  description: "Policy evaluations and studies Alvaro Espinoza Hernandez contributed to for public institutions in Chile, on education, juvenile justice and farm credit."
 toc: false
 ---
 

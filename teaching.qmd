@@ -1,5 +1,8 @@
 ---
 title: "Teaching"
+description-meta: "Teaching experience of Alvaro Espinoza Hernandez at Colorado State University and the University of Chile."
+open-graph:
+  description: "Teaching experience of Alvaro Espinoza Hernandez at Colorado State University and the University of Chile."
 toc: false
 ---
 

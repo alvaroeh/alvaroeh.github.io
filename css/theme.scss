@@ -59,9 +59,12 @@ div.quarto-about-trestles .about-entity .about-link:hover {
 
 @media (max-width: 575.98px) {
   .navbar-brand-container { max-width: none; }
-  .navbar-title { font-size: 1.05rem; }
+  .navbar-title { font-size: clamp(.6rem, 3.7vw, 1.05rem); }
+  .navbar-brand-container { margin-left: 0; margin-right: 0; padding: 0; }
+  .navbar > .container-fluid { flex-wrap: nowrap; }
+  .navbar-collapse { position: absolute; top: 100%; left: 0; right: 0; background: $cream; padding: 0 1.5rem; border-bottom: 1px solid $sand; }
   div.quarto-about-trestles .about-entity { width: 100%; padding: 1rem 0 0; }
-  .quarto-about-trestles .about-image { width: 100%; max-width: 20rem; margin: 0 auto; }
+  .quarto-about-trestles .about-image { width: 100%; max-width: min(20rem, calc(100vw - 56px)); margin: 0 auto; }
   div.quarto-about-trestles .about-entity .about-links {
     flex-direction: row;
     flex-wrap: wrap;
