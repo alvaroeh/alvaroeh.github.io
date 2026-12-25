@@ -1,6 +1,6 @@
 ---
-title: "Lauren Chenarides"
-image: "images/photo.png"
+title: "Alvaro Espinoza H."
+image: "images/photo.jpg"
 execute: 
   echo: false
   warning: false
@@ -8,19 +8,19 @@ about:
   template: trestles
   links:
     - text: '<i class="ai ai-cv fa-lg"></i>'
-      href: https://laurenchenarides.com/cv.html
+      href: https://github.com/alvaroeh/website/cv.pdf
     - icon: github
-      href: https://github.com/laurenchenarides
+      href: https://github.com/alvaroeh
     - icon: linkedin
-      href: https://www.linkedin.com/in/laurenchenarides/
+      href: www.linkedin.com/in/alvaroeh18
     - text: '<i class="ai ai-google-scholar fa-lg"></i>'
-      href: https://scholar.google.com/citations?user=07RAgEQAAAAJ&hl=en
+      href: https://scholar.google.com/citations?hl=en&user=fDPIi2MAAAAJ
     - text: '<i class="ai ai-orcid fa-lg"></i>'
-      href: https://orcid.org/my-orcid?orcid=0000-0001-8983-9694
+      href: https://orcid.org/0009-0005-2462-5499
 ---
 
 ### Welcome to my personal website!
 
-I am an applied economist, data geek, baker, dog mom, and Associate Professor in the Department of Agricultural and Resource Economics at Colorado State University. My research examines food retail markets, consumer food decisions, and the role of data infrastructure in supporting evidence-based food policy. Through projects like [DemocratizingData.ai](https://democratizingdata.ai/), I work to make data and research tools more transparent, accessible, and useful for public decision-making.
+I am an applied economist, dog father, cyclist, and PhD student in the Department of Agricultural and Resource Economics at Colorado State University. My research interests are development, consumer and producer economics.
 
 Please visit my [research](research.qmd) page, read more [about me](bio.qmd), or [get in touch](bio.qmd#looking-for-a-speaker-advisor-or-collaborator-lets-talk) if you are interested in collaborating or learning more about my work.
